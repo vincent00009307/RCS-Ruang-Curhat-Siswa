@@ -1906,3 +1906,17 @@ button,
     transition-duration: .01ms !important;
   }
 }
+
+
+/* Contact section contrast fix: keep all text readable on the light card. */
+.cta-box {
+  color: #1d2b36;
+}
+
+.cta-box .contact-note {
+  color: #1d2b36;
+}
+
+.cta-box .eyebrow {
+  color: #987b50;
+}
